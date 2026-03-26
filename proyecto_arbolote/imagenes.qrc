@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/">
+        <file>imagenes/level1_psico.png</file>
+        <file>imagenes/level2_psico.png</file>
+        <file>imagenes/level3_psico.png</file>
+        <file>imagenes/level4_psico.png</file>
+        <file>imagenes/level5_psico.png</file>
+        <file>imagenes/fondo_psico.png</file>
+        <file>imagenes/level5_salud.png</file>
+        <file>imagenes/level4_salud.png</file>
+        <file>imagenes/level3_salud.png</file>
+        <file>imagenes/level2_salud.png</file>
+        <file>imagenes/level1_salud.png</file>
+        <file>imagenes/level5_respo.png</file>
+        <file>imagenes/level4_respo.png</file>
+        <file>imagenes/level3_respo.png</file>
+        <file>imagenes/level2_respo.png</file>
+        <file>imagenes/level1_respo.png</file>
+        <file>imagenes/fondo_salud.png</file>
+        <file>imagenes/fondo_obj.png</file>
+        <file>imagenes/fondo_subsalud.png</file>
+        <file>imagenes/fondo_respo.png</file>
+        <file>imagenes/fondo_inicio.jpeg</file>
+        <file>imagenes/fondo_general.jpeg</file>
+        <file>imagenes/fondo_mdi.jpeg</file>
+        <file>imagenes/fondo_ventanas.jpeg</file>
+        <file>imagenes/icono.png</file>
+    </qresource>
+</RCC>

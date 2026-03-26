@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>inicio</class>
+ <widget class="QWidget" name="inicio">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>807</width>
+    <height>434</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>GrowTREE</string>
+  </property>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>300</y>
+     <width>281</width>
+     <height>111</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+    background-color: rgba(220, 190, 255, 0.85);  
+    border-radius: 20px;
+    border: 1px solid rgba(140, 100, 200, 0.4);
+    padding: 12px;
+}
+QFrame QLabel {
+    color: white;
+    font-family: &quot;Nunito&quot;;
+    font-size: 18px;
+    font-weight: 600;
+}
+QLabel#label_18 {
+	color: #4b2e83;
+    font-size: 14px;
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_14">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>261</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #111111;
+    font-size: 13px;
+    font-weight: 500;
+}</string>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_2">
+   <property name="geometry">
+    <rect>
+     <x>-100</x>
+     <y>10</y>
+     <width>821</width>
+     <height>131</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+    background-color: #d6b4fc;
+}
+QLabel#label_15{
+    background-color: rgba(220, 190, 255, 0.85);  
+    padding: 12px;
+	border-radius: 20px;
+    border: 1px solid rgba(140, 100, 200, 0.1);
+    color: #4b2e83;
+    font-weight: bold;
+    font-size: 18px;
+}
+QLabel#label_16 {
+    color: #4b2e83;
+    font-size: 14px;
+}
+QLabel#label {
+    color: #4b2e83;
+    font-size: 14px;
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_15">
+    <property name="geometry">
+     <rect>
+      <x>160</x>
+      <y>0</y>
+      <width>261</width>
+      <height>131</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #000000;
+    font-size: 25px;
+    font-weight: 700; 
+}</string>
+    </property>
+    <property name="text">
+     <string>GrowTREE</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignHCenter|Qt::AlignmentFlag::AlignTop</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_16">
+    <property name="geometry">
+     <rect>
+      <x>-40</x>
+      <y>50</y>
+      <width>661</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #111111;
+    font-size: 15px;
+    font-weight: 500;
+}</string>
+    </property>
+    <property name="text">
+     <string>AGENDA+
+para desarrollo personal</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>510</x>
+      <y>20</y>
+      <width>221</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #111111;
+    font-size: 15px;
+    font-weight: 500;
+}</string>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QFrame" name="frame_3">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>280</y>
+     <width>311</width>
+     <height>141</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+    background-color: #d7b3ff;    
+    border: none;                 
+    padding: 12px;                
+}
+QFrame QLabel {
+    color: #000000;
+    background: transparent;
+    border: none;
+}
+</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Raised</enum>
+   </property>
+   <widget class="QLabel" name="dia">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>10</y>
+      <width>311</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>hola</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="frase">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>100</y>
+      <width>328</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>La disciplina con el tiempo traen el progreso</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="progre">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>50</y>
+      <width>321</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>hola</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label_17">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>300</y>
+     <width>21</width>
+     <height>111</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+    color: #111111;
+    font-size: 13px;
+    font-weight: 500;
+}</string>
+   </property>
+   <property name="text">
+    <string>📆 
+
+
+🌿
+
+
+🌸 </string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="fondo">
+   <property name="geometry">
+    <rect>
+     <x>-10</x>
+     <y>10</y>
+     <width>751</width>
+     <height>431</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>TextLabel</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>750</x>
+     <y>130</y>
+     <width>66</width>
+     <height>18</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>TextLabel</string>
+   </property>
+  </widget>
+  <widget class="QFrame" name="frame_4">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>150</y>
+     <width>671</width>
+     <height>251</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+   	background-color: rgba(220, 190, 255, 0.85);  /* Lila más claro */
+    border-radius: 20px;
+    border: 1px solid rgba(150, 90, 100, 0.5);    /* Contraste sutil */
+    padding: 12px;
+}
+QFrame QLabel {
+    background-color: rgba(240, 220, 255, 0.95);  
+    padding: 12px;
+	border-radius: 20px;
+    border: 1px solid rgba(140, 100, 200, 0.1);
+    color: #4b2e83;
+    font-weight: bold;
+    font-size: 18px;
+}
+</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Shadow::Raised</enum>
+   </property>
+   <widget class="QLabel" name="label_18">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>631</width>
+      <height>211</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    color: #2e004f;
+    font-size: 20px;
+    font-weight: 600;
+}</string>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+  </widget>
+  <zorder>fondo</zorder>
+  <zorder>frame</zorder>
+  <zorder>frame_2</zorder>
+  <zorder>frame_3</zorder>
+  <zorder>label_17</zorder>
+  <zorder>label_2</zorder>
+  <zorder>frame_4</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
